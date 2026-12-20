@@ -1,0 +1,3 @@
+.pio/
+backup/
+sdkconfig.esp32s3*
